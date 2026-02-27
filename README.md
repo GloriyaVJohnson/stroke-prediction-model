@@ -47,16 +47,16 @@ Data preprocessing played a crucial role in improving model performance.
 
 To develop a predictive model that helps identify individuals at risk of stroke using healthcare data, supporting early intervention and clinical decision-making.
 
-👩‍⚕️ Author
+ Author
 
 Gloriya V Johnson
 BSN Nurse | Aspiring Data Analyst
 
-📌 How to View the Project
+ How to View the Project
 
 Open the HTML report directly:
-👉 Build-deploy-stroke-prediction-model-R.html
+ Build-deploy-stroke-prediction-model-R.html
 
-🏆 Course Project
+🏆Course Project
 
-This project was completed as part of a Data Analytics / Machine Learning course project.
+This project was completed as part of a Data Analytics & Machine Learning course project.
